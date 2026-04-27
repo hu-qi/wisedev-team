@@ -2,6 +2,8 @@
 
 `wisedev-team` is a Teamskill for running WiseDev as a multi-role product delivery team. It coordinates seven roles across requirements, design, API contract, UX direction, Vue mock prototype implementation, and independent review gates.
 
+- **TeamSKillsHub**: https://teamskills.openjiuwen.com/skills/3a370e5b8f2844599c59ef593a9b9289
+
 This repository is intended to be used together with the local `wisedev-suite` skills named in [dependencies.yaml](dependencies.yaml).
 
 ## What This Team Does

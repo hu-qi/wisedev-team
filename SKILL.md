@@ -6,6 +6,7 @@ description: |
   Do NOT use for tiny single-stage edits, isolated template lookup, or tasks outside the WiseDev product-delivery lifecycle.
 version: "0.1"
 kind: team-skill
+hub_url: https://teamskills.openjiuwen.com/skills/3a370e5b8f2844599c59ef593a9b9289
 roles:
   - id: team_leader
     purpose: Orchestrates stages, dispatches roles, enforces gates, and emits handoff decisions.
