@@ -1,0 +1,41 @@
+skills:
+  - name: using-wisedev
+    source: local
+    required: true
+    purpose: Detects WiseDev activation and maps user goals to the correct entry stage.
+  - name: wisedev-orchestrator
+    source: local
+    required: true
+    purpose: Provides stage routing, context packaging, and handoff discipline for the team leader.
+  - name: wisedev-meeting-to-spec
+    source: local
+    required: true
+    purpose: Converts raw meeting notes, transcripts, or mixed business input into requirement briefs.
+  - name: wisedev-requirement-spec
+    source: local
+    required: true
+    purpose: Produces formal requirement specifications, acceptance criteria, and traceability.
+  - name: wisedev-design-doc
+    source: local
+    required: true
+    purpose: Produces system design, module boundaries, flows, data models, and implementation constraints.
+  - name: wisedev-openapi-contract
+    source: local
+    required: true
+    purpose: Produces OpenAPI contracts, examples, validation checks, and mock-ready interface boundaries.
+  - name: wisedev-prototype-design
+    source: local
+    required: true
+    purpose: Produces UX direction, page inventory, interaction rules, theme package, and design critique.
+  - name: wisedev-vue-mock-prototype
+    source: local
+    required: true
+    purpose: Builds Vue 3 plus local mock prototype assets from accepted contracts and design constraints.
+
+tools:
+  - name: python
+    required: true
+    purpose: Runs OpenAPI, prototype-design, and Vue prototype helper scripts when those stages are requested.
+  - name: node
+    required: false
+    purpose: Runs or verifies generated Vue prototype projects when the user wants local frontend execution.
